@@ -1,0 +1,121 @@
+*{
+    box-sizing:border-box;
+    font-family:"Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", sans-serif;
+    margin: 0;
+    padding: 0; 
+}
+$color: black;
+@mixin text($color){
+    color: $color;
+    font-size: 36px;
+    font-weight:normal;
+    letter-spacing:10px;
+}
+@mixin text2($color){
+    color: $color;
+    font-size:14px;
+}
+header{
+    height:80px;
+    width: 100%;
+    background-color:#F0F0F0;
+    position: fixed;
+    top: 0;
+    margin: 0 auto;
+    z-index:10;
+    h1{
+        float:left;
+        color:$color;
+        padding: 3px 20px;
+        margin:10px 0 0 100px;
+        font-weight:normal;
+        letter-spacing:10px;
+        font-size:36px;
+    }
+    .nav a{
+        @include text2($color);
+        float:left;
+        padding-left: 30px;
+        line-height: 80px;
+        text-decoration: none;
+    }
+    .inquiry a{
+        float:right;
+        text-decoration: none;
+        color:white;
+        background-color: $color;
+        height:100%;
+        font-size:12px;
+        line-height:80px;
+        width: 200px;
+        text-align:center;
+    }
+}
+main{
+    width: 100%;
+    margin-top: 80px;
+    background-color: #F0F0F0;
+    padding-bottom: 50px;
+    .content0{
+        margin: 80px 0;
+        padding: 0 15%;
+        .content1{
+            padding: 80px 0;        
+            h2{
+            @include text($color);
+            }
+            p{
+            @include text2($color);
+            }
+        }
+        .content2{
+            .content2-1{
+                margin-bottom: 70px;
+            }
+        }
+        .content3{
+            text-align: center;
+            p{
+                text-align:left;
+            }
+            span{
+                color: #FF0000;
+            }
+            .content3-1{
+                width:100%;
+                margin-top:10px;
+                margin-bottom:30px;
+                padding:20px;
+                border:1px solid white;
+            }
+            textarea{
+                height: 200px;
+            }
+            .content3-2{
+                padding:10px 40px;
+                border:1px solid $color;
+            }
+        }
+    }
+}
+
+footer{
+    height: 220px;
+    margin: 70px 0 20px 0;
+    padding: 0 13%;
+    .footer-box{
+        display: flex;
+        justify-content: space-between;
+        h1{
+            float:left;
+            color:$color;
+            margin-top: 30px;
+            font-weight:normal;
+            letter-spacing:10px;
+            font-size:36px;
+        }
+    }
+    .footer-bottom{
+        margin-top: 60px;
+    }
+}

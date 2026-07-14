@@ -1,0 +1,301 @@
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+  font-family: "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  height: 80px;
+  width: 100%;
+  background-color: white;
+  position: fixed;
+  top: 0;
+  margin: 0 auto;
+  z-index: 10;
+}
+header h1 {
+  float: left;
+  color: black;
+  padding: 3px 20px;
+  margin: 10px 0 0 100px;
+  font-weight: normal;
+  letter-spacing: 10px;
+  font-size: 36px;
+}
+header .nav a {
+  color: black;
+  font-size: 14px;
+  float: left;
+  padding-left: 30px;
+  line-height: 80px;
+  text-decoration: none;
+}
+header .inquiry a {
+  float: right;
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  height: 100%;
+  font-size: 12px;
+  line-height: 80px;
+  width: 200px;
+  text-align: center;
+}
+
+main {
+  width: 100%;
+  margin-top: 80px;
+  background-color: #F0F0F0;
+  padding-bottom: 50px;
+}
+main .top {
+  width: 100%;
+  max-width: 100%;
+}
+main .pc {
+  display: block;
+}
+main .sp {
+  display: none;
+}
+main .content0 {
+  margin: 100px 0;
+  padding: 0 15%;
+}
+main .content0 .content1::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 1px;
+  background-color: black;
+  margin: 60px 0 0;
+}
+main .content0 .content1 h2 {
+  color: black;
+  font-size: 36px;
+  font-weight: normal;
+  letter-spacing: 10px;
+}
+main .content0 .content1 p {
+  color: black;
+  font-size: 14px;
+}
+main .content0 .content2 {
+  color: black;
+  font-size: 14px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+}
+main .content0 .content2 .content2-0 {
+  width: 30%;
+}
+main .content0 .content2 .content2-1::before {
+  content: "";
+  display: block;
+  width: 1.3px;
+  height: 70px;
+  background-color: black;
+  margin: 0px 20px 0 0;
+  float: left;
+}
+main .content0 .content2 .content2-1 {
+  width: 30%;
+}
+main .content0 .content2 .content2-title {
+  float: left;
+}
+main .content0 .content2 .content2-title2 {
+  float: left;
+  background-color: black;
+  color: white;
+  margin-left: 20px;
+  padding: 2px 7px;
+}
+main .content0 .content2 .content2-title3 {
+  margin-top: 20px;
+}
+main .about {
+  width: 100%;
+}
+main .about .about2 {
+  display: flex;
+  justify-content: space-between;
+}
+main .about .about2 .about-img .about-pc {
+  display: block;
+}
+main .about .about2 .about-img .about-sp {
+  display: none;
+}
+main .about .about2 .about-img {
+  width: 100%;
+  max-width: 100%;
+  display: block;
+}
+main .about .about2 .about-box {
+  width: 35%;
+  max-width: 35%;
+  margin: 150px 80px 0 80px;
+}
+main .about .about2 .about-title::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 1px;
+  background-color: black;
+  margin: 60px 0 0;
+}
+main .about .about2 .about-title h2 {
+  color: black;
+  font-size: 36px;
+  font-weight: normal;
+  letter-spacing: 10px;
+}
+main .about .about2 .about-title p {
+  color: black;
+  font-size: 14px;
+}
+main .about .about2 .about-text {
+  color: black;
+  font-size: 14px;
+  margin-top: 75px;
+}
+main .about .about2 .about-text p {
+  line-height: 2;
+}
+main .business {
+  width: 100%;
+  margin: 100px 0;
+  padding: 0 15%;
+}
+main .business .business-title::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 1px;
+  background-color: black;
+  margin: 60px 0 0;
+}
+main .business .business-title h2 {
+  color: black;
+  font-size: 36px;
+  font-weight: normal;
+  letter-spacing: 10px;
+}
+main .business .business-title p {
+  color: black;
+  font-size: 14px;
+}
+main .business .business-img {
+  padding: 5% 10%;
+}
+main .business .business-img p {
+  color: black;
+  font-size: 14px;
+}
+main .business .business-img .business-img0 {
+  display: flex;
+  justify-content: space-between;
+}
+main .business .business-img .business-img0 .business-img1-1 {
+  width: 100%;
+  margin: 6% 0;
+}
+main .business .business-img .business-img0 img {
+  width: 100%;
+  max-width: 95%;
+  margin-top: 4%;
+}
+main .business .business-img .business-img0 .business-img1 {
+  margin-top: 13%;
+}
+main .business .business-img .business-img0 p::before {
+  content: "";
+  display: block;
+  width: 10px;
+  height: 1px;
+  background-color: black;
+  margin: 14px 10px 0 0;
+  float: left;
+}
+main .company-info {
+  width: 100%;
+  margin: 100px 0;
+  padding: 0 15%;
+  display: flex;
+  position: relative;
+}
+main .company-info p {
+  color: black;
+  font-size: 14px;
+}
+main .company-info .company-info-box {
+  width: 58%;
+  background-color: white;
+  padding: 90px 120px 90px 60px;
+}
+main .company-info .company-info-box .company-info-title::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 1px;
+  background-color: black;
+  margin: 60px 0 0;
+}
+main .company-info .company-info-box .company-info-title h2 {
+  color: black;
+  font-size: 36px;
+  font-weight: normal;
+  letter-spacing: 10px;
+}
+main .company-info .company-info-box .company-info-text-box {
+  margin: 50px 5% 0 0;
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+}
+main .company-info .company-info-box .company-info-text-box .company-info-text {
+  padding-right: 20px;
+}
+main .company-info .company-info-box .company-info-text-box .company-info-text2 {
+  margin-right: 20px;
+}
+main .company-info .company-info-box .company-info-text-box p {
+  line-height: 2.3;
+}
+main .company-info .company-info-img {
+  position: absolute;
+  padding: 130px 15% 0 35%;
+}
+main .company-info .company-info-img img {
+  width: 100%;
+}
+
+.clear {
+  clear: left;
+}
+
+footer {
+  height: 220px;
+  margin: 70px 0 20px 0;
+  padding: 0 13%;
+}
+footer .footer-box {
+  display: flex;
+  justify-content: space-between;
+}
+footer .footer-box h1 {
+  float: left;
+  color: black;
+  margin-top: 30px;
+  font-weight: normal;
+  letter-spacing: 10px;
+  font-size: 36px;
+}
+footer .footer-bottom {
+  margin-top: 60px;
+}/*# sourceMappingURL=style.css.map */

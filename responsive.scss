@@ -1,0 +1,169 @@
+@mixin card2{
+    &::after{
+        margin: 20px 0 0;
+    }
+}
+@media (max-width: 1000px) {
+    header{
+        h1{
+            margin:10px 0 0 4%;
+        }
+    }
+    main{
+        padding-bottom: 20px;
+        .content0{
+        padding: 0 4%;
+        }
+        .about{
+            .about2{
+                display: block;
+                .about-box{
+                    width:100%;
+                    max-width: 100%;
+                    padding: 0 15%;
+                    margin: 150px 0 0 0;
+                }
+            }
+        }
+        .business{
+            .business-img{
+            padding: 5% 0;
+            }
+        }
+        .company-info{
+            display: block;
+            .company-info-box{
+                width: 100%;
+                padding: 30px 20px;
+            }
+            .company-info-img{
+                position: static;
+                padding: 20px 0 0 0;
+                img{
+                    width: 100%;
+                }
+            }
+        }
+    }    
+    
+}
+
+@media (max-width: 700px) {
+    header{
+        padding: 0 2%;
+        h1{
+            float:none;
+            padding: 0 0;
+            margin:0 0 0 10px;
+        }
+        .nav{
+            display: flex;
+            justify-content: space-between;
+        }
+        .nav a{
+            float:none;
+            line-height: 5px;
+            padding: 5px 0 0 10px;
+        }
+        .inquiry{
+            display:none;
+        }
+    }
+    main{
+        .pc{ display: none; }
+        .sp{ display: block; }
+        .content0{
+            .content2{
+                flex-direction: column;
+                .content2-0{
+                    width: 100%;
+                }
+                .content2-1{
+                    &::before{
+                        display: none;
+                    }
+                    width: 100%;
+                    margin-top: 30px;
+                }
+
+            }
+        }
+        .about{
+            flex-direction: column;
+            .about2{
+                .about-img{
+                    .about-pc{ display: none; }
+                    .about-sp{ 
+                        display: block; 
+                        width: 100%;
+                        max-width: 100%;
+                    }
+                }
+                .about-box{
+                    width:100%;
+                    max-width: 100%;
+                    margin: 0;
+                    padding: 10px 20px;
+                }
+                .about-title{
+                    @include card2;
+                }
+                .about-text{
+                    margin-top: 20px;
+                }
+            }
+        }
+        .business{
+            padding: 10px 20px;
+            .business-title{
+                @include card2;
+            }
+            .business-img{
+                .business-img0{
+                    display:block;
+                }
+            }
+        }
+        .company-info{
+            padding: 0 10px;
+            .company-info-box{
+                height: 700px;
+                padding: 20px 10px;
+                .company-info-title{
+                    @include card2;
+                }
+                .company-info-text-box{
+                    margin: 0;
+                    display: block;
+                    .company-info-text p{
+                        line-height:5.5;
+                        margin-left: 1%;
+                    }
+                    .company-info-text2{
+                        position:absolute;
+                        top:30px;
+                        width:100%;
+                        margin-left: 3%;
+                        p{
+                            line-height:2;
+                            span{
+                                line-height:5.5;
+                                display: inline-block;
+                                margin-bottom: 25px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    footer{
+        padding: 0 5%;
+        .footer-box{
+            display: block;
+            h1{
+                float:none;
+            }
+        }
+    }
+}

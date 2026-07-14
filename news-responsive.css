@@ -1,0 +1,48 @@
+@media (max-width: 1000px) {
+  header h1 {
+    margin: 10px 0 0 4%;
+  }
+  main {
+    padding-bottom: 20px;
+  }
+  main .content0 {
+    padding: 0 4%;
+  }
+}
+@media (max-width: 700px) {
+  header {
+    padding: 0 2%;
+  }
+  header h1 {
+    float: none;
+    padding: 0 0;
+    margin: 0 0 0 10px;
+  }
+  header .nav {
+    display: flex;
+    justify-content: space-between;
+  }
+  header .nav a {
+    float: none;
+    line-height: 5px;
+    padding: 5px 0 0 10px;
+  }
+  header .inquiry {
+    display: none;
+  }
+  main {
+    margin-top: 50px;
+  }
+  main .content0 {
+    margin: 20px 0;
+  }
+  footer {
+    padding: 0 5%;
+  }
+  footer .footer-box {
+    display: block;
+  }
+  footer .footer-box h1 {
+    float: none;
+  }
+}/*# sourceMappingURL=news-responsive.css.map */

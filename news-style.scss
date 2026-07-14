@@ -1,0 +1,141 @@
+*{
+    box-sizing:border-box;
+    font-family:"Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", sans-serif;
+    margin: 0;
+    padding: 0; 
+}
+$color: black;
+@mixin text($color){
+    color: $color;
+    font-size: 36px;
+    font-weight:normal;
+    letter-spacing:10px;
+}
+@mixin text2($color){
+    color: $color;
+    font-size:14px;
+}
+@mixin card2($color){
+    &::after{
+        content: "";
+        display: block;
+        width: 100%;
+        height: 1px;
+        background-color: $color;
+        margin: 10px 0 0;
+    }
+}
+header{
+    height:80px;
+    width: 100%;
+    background-color:#F0F0F0;
+    position: fixed;
+    top: 0;
+    margin: 0 auto;
+    z-index:10;
+    h1{
+        float:left;
+        color:$color;
+        padding: 3px 20px;
+        margin:10px 0 0 100px;
+        font-weight:normal;
+        letter-spacing:10px;
+        font-size:36px;
+    }
+    .nav a{
+        @include text2($color);
+        float:left;
+        padding-left: 30px;
+        line-height: 80px;
+        text-decoration: none;
+    }
+    .inquiry a{
+        float:right;
+        text-decoration: none;
+        color:white;
+        background-color: $color;
+        height:100%;
+        font-size:12px;
+        line-height:80px;
+        width: 200px;
+        text-align:center;
+    }
+}
+main{
+    width: 100%;
+    margin-top: 80px;
+    background-color: #F0F0F0;
+    padding-bottom: 50px;
+    .content0{
+        margin: 80px 0;
+        padding: 0 15%;
+        .content1{
+            padding: 80px 0;        
+            h2{
+            @include text($color);
+            }
+            p{
+            @include text2($color);
+            }
+        }
+        .content2{
+            display: flex;
+            justify-content: flex-start;
+            margin-bottom: 40px;
+            .content2-1{
+                width: 30%;
+                text-align:center;
+                @include card2($color);
+            }
+            .content2-2{
+                width: 70%;
+                @include card2($color);
+            }
+        }
+        .content3{
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            .content3-1{
+                border-bottom: 1px solid #ccc;
+                padding-bottom: 50px;
+                margin: 15px 0;
+                p{
+                    line-height:2;
+                }
+            }
+            .content3-2{
+                display: flex;
+                justify-content: flex-start;
+            }
+            .content3-title2{
+                float:left;
+                background-color: $color;
+                color:white;
+                margin-left: 20px;
+                padding:0.5px 7px;
+            }
+        }
+    }
+}
+
+footer{
+    height: 220px;
+    margin: 70px 0 20px 0;
+    padding: 0 13%;
+    .footer-box{
+        display: flex;
+        justify-content: space-between;
+        h1{
+            float:left;
+            color:$color;
+            margin-top: 30px;
+            font-weight:normal;
+            letter-spacing:10px;
+            font-size:36px;
+        }
+    }
+    .footer-bottom{
+        margin-top: 60px;
+    }
+}
